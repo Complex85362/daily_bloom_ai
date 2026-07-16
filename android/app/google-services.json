@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "146193551967",
+    "project_id": "dailybloomai-6ae29",
+    "storage_bucket": "dailybloomai-6ae29.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:146193551967:android:3e075726a984d5a8c2c1ea",
+        "android_client_info": {
+          "package_name": "com.example.daily_bloom_ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "146193551967-0hjkolpvpj3v8phurf6vsjeu26r5j9m3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.daily_bloom_ai",
+            "certificate_hash": "7abd5972c3be4915f430d6d1365376e833caadbd"
+          }
+        },
+        {
+          "client_id": "146193551967-jslt6r5jlm5dqfp79d2r9jbpinh7p425.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDN_Mo70oSUaW7XQCx3w_82AIBcX5tRk3c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "146193551967-jslt6r5jlm5dqfp79d2r9jbpinh7p425.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "146193551967-e70418dmbskai3oj7kohuhh91ga5p37g.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.dailyBloomAi"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
